@@ -1,4 +1,5 @@
 Need to update but a quick collection of technical tips!
+(just start working on a feature branch and commit back the change to the branch. Some useful git commands will follow for additional jobs: forking, create new branch, etc.)
 
 1. git clone -b feature/srw-docker-v1.0.1 https://github.com/jkbk2004/ufs-srweather-app
 
