@@ -29,13 +29,7 @@ Actions list follow-ups:
 
 1. prepared ubuntu-20.4-epic container and followed up to add libtiff-dev package in it.
 
-
-
-
-
-
-
-
+Other technical tips:
 
 Need to update but a quick collection of technical tips!
 (just start working on a feature branch and commit back the change to the branch. Some useful git commands will follow for additional jobs: forking, create new branch, etc.)
