@@ -11,16 +11,16 @@ AUS-build-test Run Status:
 | Ubuntu20.04                 | gnu-9.3   |         |         |
 | MacOS                       |           |         |         |
 
-| 2) hpc-satck from container |           |         |         |
-|-----------------------------|-----------|---------|---------|
-|                             | SRW       | MRW     |         |
-| Orion                       | intel     |         |         |
-| Cheyenne                    |           |         |         |
-| AWS                         |           |         |         |
-| GC                          |           |         |         |
-| Azure                       |           |         |         |
-| Ubuntu20.04                 |           |         |         |
-| MacOS                       |           |         |         |
+| 2) hpc-satck from container |           |         | 
+|-----------------------------|-----------|---------|
+|                             | SRW       | MRW     |         
+| Orion                       | intel     |         |         
+| Cheyenne                    |           |         |         
+| AWS                         |           |         |         
+| GC                          |           |         |         
+| Azure                       |           |         |         
+| Ubuntu20.04                 |           |         |         
+| MacOS                       |           |         |         
 
 
 
