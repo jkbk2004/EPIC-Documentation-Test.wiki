@@ -17,13 +17,17 @@ AUS-build-test Run Status:
 
 |                             | SRW       | MRW     |      
 |-----------------------------|-----------|---------|
-| Orion                       | intel     |         |         
+| Orion                       | intel     | intel   |         
 | Cheyenne                    |           |         |         
 | AWS                         |           |         |         
 | GC                          |           |         |         
 | Azure                       |           |         |         
 | Ubuntu20.04                 |           |         |         
-| MacOS                       |           |         |         
+| MacOS                       |           |         | 
+
+Actions list follow-ups:
+
+1. prepared ubuntu-20.4-epic container and followed up to add libtiff-dev package in it.
 
 
 
