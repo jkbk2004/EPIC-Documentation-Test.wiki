@@ -27,9 +27,31 @@ AUS-build-test Run Status:
 | MacOS                       |           |         | 
 | Redline cluster             |           |         |         
 
-Actions list follow-ups:
+Actions:
 
-1. prepared ubuntu-20.4-epic container and followed up to add libtiff-dev package in it.
+1. prepared ubuntu20.04-epic container and followed up to add libtiff-dev package in it.
+
+hpc-build steps (aws case):
+
+1. singularity pull ubuntu20.04-epic.sif docker://noaaepic/ubuntu20.04-epic
+
+2. singularity build --sandbox ubuntu20.04-epic ubuntu20.04-epic.sif
+
+3. cd ubuntu20.04-epic and make contrib dir to mount /contrib to the container
+
+   cd ..
+
+4. git clone -b feature/singularity https://github.com/noaa-emc/hpc-stack.git
+  
+   cd hpc-stack
+
+ 
+   cd ..  
+
+5. singularity shell -e --writable --bind /contrib:/contrib ubuntu20.04-epic
+
+6. 
+
 
 Other technical tips:
 
