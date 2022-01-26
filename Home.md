@@ -1,9 +1,14 @@
-AUS-build-test Run Status
+AUS-build-test Run Status:
+
+1) Non-container option
 
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
+
+2) hpc-stack from container
+
 
 
 
