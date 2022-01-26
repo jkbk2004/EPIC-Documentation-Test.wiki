@@ -51,15 +51,15 @@ hpc-build steps (aws case):
 
   ./setup_modules.sh -p /home/jong/hpc-stack/cloud/hpc-modules -c config/config_custom.sh
 
-  sed -i "10 a source /usr/share/lmod/6.6/init/bash" ./build_stack.sh
+   sed -i "10 a source /usr/share/lmod/6.6/init/bash" ./build_stack.sh
 
-  sed -i "10 a source /usr/share/lmod/lmod/init/bash" ./build_stack.sh
+   sed -i "10 a source /usr/share/lmod/lmod/init/bash" ./build_stack.sh
 
-  sed -i '10 a export PATH=/usr/local/sbin:/usr/local/bin:$PATH' ./build_stack.sh
+   sed -i '10 a export PATH=/usr/local/sbin:/usr/local/bin:$PATH' ./build_stack.sh
 
-  sed -i '10 a export LD_LIBRARY_PATH=/usr/local/lib64:/usr/local/lib:$LD_LIBRARY_PATH' ./build_stack.sh
+   sed -i '10 a export LD_LIBRARY_PATH=/usr/local/lib64:/usr/local/lib:$LD_LIBRARY_PATH' ./build_stack.sh
 
-  sed -i '10 a export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:$LD_LIBRARY_PATH' ./build_stack.sh
+   sed -i '10 a export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:$LD_LIBRARY_PATH' ./build_stack.sh
 
   ./build_stack.sh -p /home/jong/hpc-stack/cloud/hpc-modules -c config/config_custom.sh -y stack/stack_custom.yaml -m
  
