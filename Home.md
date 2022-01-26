@@ -11,6 +11,7 @@ AUS-build-test Run Status:
 | Azure                       |           |         |         |
 | Ubuntu20.04                 | gnu-9.3   |         |         |
 | MacOS                       |           |         |         |
+| Redline cluster             |           |         |         |
 
  2) hpc-satck from container            
 
@@ -24,6 +25,7 @@ AUS-build-test Run Status:
 | Azure                       |           |         |         
 | Ubuntu20.04                 |           |         |         
 | MacOS                       |           |         | 
+| Redline cluster             |           |         |         
 
 Actions list follow-ups:
 
