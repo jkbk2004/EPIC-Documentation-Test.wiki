@@ -2,13 +2,27 @@ AUS-build-test Run Status:
 
 1) Non-container option
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|               | hpc-stack     |SRW           |MRW           |
+| ------------- | ------------- |------------- |------------- |
+| Orion         | intel         |intel         |intel         |
+| Cheyenne      |               |              |              |
+| AWS           | gnu-9.3       | gnu-9.3      | gnu-9.3      |
+| GC            |               |              |              |
+| AZURE         |               |              |              |
+| Ubuntu-20.4   | gnu-9.3       |              |              |
+| MacOS         |               |              |              |
 
 2) hpc-stack from container
 
+|               | hpc-stack     |SRW           |MRW           |
+| ------------- | ------------- |------------- |------------- |
+| Orion         | intel         |intel         |intel         |
+| Cheyenne      |               |              |              |
+| AWS           | gnu-9.3       | gnu-9.3      | gnu-9.3      |
+| GC            |               |              |              |
+| AZURE         |               |              |              |
+| Ubuntu-20.4   | gnu-9.3       |              |              |
+| MacOS         |               |              |              |
 
 
 
