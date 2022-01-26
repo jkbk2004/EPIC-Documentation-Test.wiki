@@ -3,7 +3,7 @@ AUS-build-test Run Status:
 1) Non-container option
 
 |               | hpc-stack     |SRW           |MRW           |
-| ------------- | ------------- |------------- |------------- |
+||------------- ||------------- ||------------ ||------------ |
 | Orion         | intel         |intel         |intel         |
 | Cheyenne      |               |              |              |
 | AWS           | gnu-9.3       | gnu-9.3      | gnu-9.3      |
