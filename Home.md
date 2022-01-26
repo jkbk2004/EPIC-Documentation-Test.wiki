@@ -1,26 +1,28 @@
 AUS-build-test Run Status:
 
+| 1) None-container           |           |         |         |
+|-----------------------------|-----------|---------|---------|
+|                             | hpc-stack | SRW     | MRW     |
+| Orion                       | intel     | intel   | intel   |
+| Cheyenne                    |           |         |         |
+| AWS                         | gnu-9.3   | gnu-9.3 | gnu-9.3 |
+| GC                          |           |         |         |
+| Azure                       |           |         |         |
+| Ubuntu20.04                 | gnu-9.3   |         |         |
+| MacOS                       |           |         |         |
+|                             |           |         |         |
+| 2) hpc-satck from container |           |         |         |
+|                             | SRW       | MRW     |         |
+| Orion                       | intel     |         |         |
+| Cheyenne                    |           |         |         |
+| AWS                         |           |         |         |
+| GC                          |           |         |         |
+| Azure                       |           |         |         |
+| Ubuntu20.04                 |           |         |         |
+| MacOS                       |           |         |         |
 
-+==============================+============+==========+==========+
-|                              | hpc-stack  | SRW      | MRW      |
-| Orion                        | intel      | intel    | intel    |
-| Cheyenne                     |            |          |          |
-| AWS                          | gnu-9.3    | gnu-9.3  | gnu-9.3  |
-| GC                           |            |          |          |
-| Azure                        |            |          |          |
-| Ubuntu20.04                  | gnu-9.3    |          |          |
-| MacOS                        |            |          |          |
-|                              |            |          |          |
-| 2) hpc-satck from container  |            |          |          |
-|                              | SRW        | MRW      |          |
-| Orion                        | intel      |          |          |
-| Cheyenne                     |            |          |          |
-| AWS                          |            |          |          |
-| GC                           |            |          |          |
-| Azure                        |            |          |          |
-| Ubuntu20.04                  |            |          |          |
-| MacOS                        |            |          |          |
-+------------------------------+------------+----------+----------+
+
+
 
 
 
