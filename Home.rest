@@ -97,9 +97,11 @@ Need to update but a quick collection of technical tips! (just start working on 
 
 sphinx usage:
 
+`link 1`_.
+
 .. _link1: https://github.com/jkbk2004/ufs-srweather-app/tree/develop/docs/UsersGuide
 
-`link2`_.
+`link 2`_.
 
 .. _link2: https://github.com/jkbk2004/ufs-srweather-app/blob/develop/docs/UsersGuide/README
 
