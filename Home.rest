@@ -153,6 +153,15 @@ Need to update but a quick collection of technical tips! (just start working on 
 
   git push origin feature/srw-docker-v1.0.1
 
+  export SINGULARITY_CACHEDIR=/contrib/Jong.Kim/singularity
+
+  export SINGULARITY_TMPDIR=/contrib/Jong.Kim/singularity/tmp
+
+  singularity pull ubuntu20.04-epic-srwapp.sif docker://noaaepic/ubuntu20.04-epic-srwapp
+
+  singularity build --sandbox ubuntu20.04-epic-srwapp ubuntu20.04-epic-srwapp.sif
+
+
 sphinx usage:
 
 `link 1`_.
