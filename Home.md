@@ -18,7 +18,7 @@ AUS-build-test Run Status:
 
 |                             | SRW       | MRW     |      
 |-----------------------------|-----------|---------|
-| Orion                       | intel     | intel   |         
+| Orion                       |           |         |         
 | Cheyenne                    |           |         |         
 | AWS                         |           |         |         
 | GC                          |           |         |         
