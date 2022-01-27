@@ -89,6 +89,46 @@ Action items
 
     ./build_stack.sh -p /home/jong/hpc-stack/cloud/hpc-modules -c config/config_custom.sh -y stack/stack_custom.yaml -m
 
+* UFS-SRW model build and forecast setup on HPCs: non-container approach::
+    
+    Clone the develop branch of the UFS-SRW weather application repository:
+
+    git clone -b develop https://github.com/ufs-community/ufs-srweather-app
+
+    cd ufs-srweather-app
+
+    Check out submodules:
+
+    ./manage_externals/checkout_externals
+
+    Load build environments and modules:
+
+    source env/build_hera_intel.env
+
+    Build the system:
+
+    mkdir build
+
+    cd build
+
+    cmake .. -DCMAKE_INSTALL_PREFIX=..
+
+    make -j 8 >& build.out &
+
+    Once all build steps are complete,a directory structure will be created as shown below in a simplified screen capture. Next steps are to set up and launch the UFS-SRW forecast experiment:
+
+    cd ../regional_workflow/ush; cp config.community.sh config.sh (need to edit config.sh according to user’s experiment configuration:
+
+    source ../../env/wflow_hera.env
+
+    Set up the experiment directory:
+
+    ./generate_FV3LAM_wflow.sh
+
+    Once the experiment sets up, the procedures to run the forecast is described in:
+
+    https://github.com/jkbk2004/ufs-srweather-app/blob/feature/srw-docker-v1.0.1/docs/UsersGuide/source/Dockersrw.rst
+
 Other technical tips
 --------------------
 
