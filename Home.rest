@@ -46,9 +46,9 @@ Containers
 Current documents and instructions
 ----------------------------------
 
-* docs/userguide on the ufs-srw-app forked branch::
+* docs/userguide on the ufs-srw-app forked branch
 
-    https://github.com/jkbk2004/ufs-srweather-app/blob/feature/srw-docker-v1.0.1/docs/UsersGuide/source/Dockersrw.rst
+    * https://github.com/jkbk2004/ufs-srweather-app/blob/feature/srw-docker-v1.0.1/docs/UsersGuide/source/Dockersrw.rst
 
 * EPIC-Documentation Test on readthedocs (sphinx)::
     
