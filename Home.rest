@@ -36,6 +36,8 @@ Containers
 
     docker://noaaepic/ubuntu20.04-epic
 
+    docker://noaaepic/ubuntu20.04-hpc-stack
+
     docker://noaaepic/ubuntu20.04-epic-srwapp
 
     docker://noaaepic/ubuntu20.04-epic-mrwapp
