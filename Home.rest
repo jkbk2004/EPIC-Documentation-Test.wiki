@@ -4,9 +4,6 @@
 AUS Cross-Platform Build and Test
 =================================
 
-.. index:: pair: code; examples
-           single: sourcecode
-
 To summarize the current status of on-going AUS build and test runs for HPC-stack and UFS-SRW app across platforms. 
 
 Test Status
