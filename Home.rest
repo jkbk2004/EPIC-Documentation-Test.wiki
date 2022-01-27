@@ -14,6 +14,10 @@ To build the HPC-stack, all you would need is to have some prerequisites install
 The prerequisites for building the HPC-stack are as follows: Lmod, CMake, make, wget, curl, and git.
 
 Building the HPC-stack
+*  Configure the build
+
+   * In this step, choose the compiler, mpi, and python you would like to use, which is done by editing the config/config_custom.sh file.
+
 
 .. csv-table:: Build and Test Status for UFS Apps: non-container
    :header: "Apps", "Orion","Cheyenne","AWS","GC","Azure","Ubuntu","MacOS","Redline cluster" 
@@ -31,68 +35,7 @@ Building the HPC-stack
 
 
 
-*  Configure the build
-
-   * In this step, choose the compiler, mpi, and python you would like to use, which is done by editing the config/config_custom.sh file.
      
-     .. list-table:: Title
-	:widths: 25 25 25 25 25 25 25 25 25
-	:header-rows: 1
-		      
-   * - Apps
-     - Orion
-     - Cheyenne
-     - AWS
-     - GC
-     - Azure
-     - Ubuntu
-     - MacOS
-     - Redline cluster 
-   * - non-container
-     -
-     - 
-     -
-     - 
-     -
-     - 
-     -
-     - 
-   * - hpc-stack
-     - intel
-     - 
-     - gnu-9.3
-     - 
-     -
-     - 
-     -
-     - 
-   * - SRW
-     - intel
-     - 
-     - gnu-9.3
-     - 
-     -
-     - 
-     -
-     - 
-   * - container
-     -
-     - 
-     -
-     - 
-     -
-     - 
-     -
-     - 
-   * - SRW
-     - intel
-     - 
-     - gnu-9.3
-     - 
-     -
-     - 
-     -
-     - 
 
 Containers
 ==========
