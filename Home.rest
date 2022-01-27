@@ -15,15 +15,16 @@ The prerequisites for building the HPC-stack are as follows: Lmod, CMake, make, 
 
 Building the HPC-stack
 
+.. csv-table:: Build and Test Status for UFS Apps
+   :header: "Apps", "Orion","Cheyenne","AWS","GC","Azure","Ubuntu","MacOS","Redline cluster" 
+   :widths: 10, 15, 15, 15, 15, 15, 15, 15, 15
 
-.. csv-table:: Frozen Delights!
-   :header: "Treat", "Quantity", "Description"
-   :widths: 15, 10, 30
+   "Non-container", "", "", "", "", "", "", "", ""
+   "hpc-stack", "intel", "", "", "gnu-9.3", "", "", "", ""
+   "SRW", "intel", "", "", "gnu-9.3", "", "", "", ""
+   "container", "", "", "", "", "", "", "", ""
+   "SRW", "intel", "", "", "gnu-9.3", "", "", "", ""
 
-   "Albatross", 2.99, "On a stick!"
-   "Crunchy Frog", 1.49, "If we took the bones out, it wouldn't be
-   crunchy, now would it?"
-   "Gannet Ripple", 1.99, "On a stick!"
 
 *  Configure the build
 
