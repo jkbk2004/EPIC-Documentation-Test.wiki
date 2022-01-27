@@ -39,6 +39,9 @@ The HPC-stack uses the Intel ‘classic’ compilers (ifort, icc, icpc), which a
 Items and actions taken on 01-26-2022
 -------------------------------------
 
+.. code-block:: bash
+    :caption: Code block with syntax highlighting and line numbers
+
 * prepared ubuntu20.04-epic container and followed up to add libtiff-dev package in it::
     
 * hpc-build steps (aws case)::
