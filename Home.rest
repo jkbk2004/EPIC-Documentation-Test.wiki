@@ -41,6 +41,8 @@ Items and actions taken on 01-26-2022
 
 .. code-block:: bash
     :caption: Code block with syntax highlighting and line numbers
+    singularity pull ubuntu20.04-epic.sif docker://noaaepic/ubuntu20.04-epic
+    singularity build --sandbox ubuntu20.04-epic ubuntu20.04-epic.sif
 
 * prepared ubuntu20.04-epic container and followed up to add libtiff-dev package in it::
     
