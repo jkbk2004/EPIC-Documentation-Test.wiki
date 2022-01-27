@@ -32,7 +32,7 @@ Build and test runs are classified into two approaches based on container and no
 Containers
 ----------
 
-* Several containers currently available on AUS team::
+* Several containers currently available on AUS team (built on ubuntu20.04 container)::
 
     docker://noaaepic/ubuntu20.04-epic
 
