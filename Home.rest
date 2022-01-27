@@ -40,6 +40,18 @@ Containers
 
     docker://noaaepic/ubuntu20.04-epic-mrwapp
 
+
+Current documents and instructions
+----------------------------------
+
+* docs/userguide on the ufs-srw-app forked branch::
+
+    https://github.com/jkbk2004/ufs-srweather-app/blob/feature/srw-docker-v1.0.1/docs/UsersGuide/source/Dockersrw.rst
+
+* EPIC-Documentation Test on readthedocs (sphinx)::
+    
+    https://epic-documentation-test.readthedocs.io/en/latest/
+
 Action items
 ------------
 
