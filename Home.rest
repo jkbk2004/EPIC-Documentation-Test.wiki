@@ -36,10 +36,14 @@ Containers
 
     docker://noaaepic/ubuntu20.04-epic
 
-Items and actions taken on 01-26-2022
--------------------------------------
+    docker://noaaepic/ubuntu20.04-epic-srwapp
 
-* prepared ubuntu20.04-epic container and followed up to add libtiff-dev package in it::
+    docker://noaaepic/ubuntu20.04-epic-mrwapp
+
+Action items
+------------
+
+* update on 01-26-2022: prepared ubuntu20.04-epic container and followed up to add libtiff-dev package in it::
     
 * hpc-build steps (aws case)::
 
