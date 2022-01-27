@@ -4,22 +4,14 @@
 AUS Cross-Platform Build and Test
 =================================
 
-HPC-stack is a repository that provides a unified, shell script-based build system for building the software stack needed for the Unified Forecasting System (UFS) and applications. HPC-stack is part of the NCEPLIBS project and was written for the Joint Effort for Data assimilation Integration (JEDI) framework.
+To summarize the current status of on-going AUS build and test runs for HPC-stack and UFS-SRW app across platforms. 
 
-How is the HPC-stack built?
----------------------------
+Test Status
+-----------
 
-To build the HPC-stack, all you would need is to have some prerequisites installed and to follow three steps.
+Build and test runs are classified into two approaches based on container and non-container.
 
-The prerequisites for building the HPC-stack are as follows: Lmod, CMake, make, wget, curl, and git.
-
-Building the HPC-stack
-*  Configure the build
-
-   * In this step, choose the compiler, mpi, and python you would like to use, which is done by editing the config/config_custom.sh file.
-
-
-.. csv-table:: Build and Test Status for UFS Apps: non-container
+.. csv-table:: Non-container
    :header: "Apps", "Orion","Cheyenne","AWS","GC","Azure","Ubuntu","MacOS","Redline cluster" 
    :widths: 10, 15, 15, 15, 15, 15, 15, 15, 15
 
