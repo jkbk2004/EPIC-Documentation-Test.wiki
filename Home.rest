@@ -57,7 +57,7 @@ Action items
 
 * update on 01-26-2022: prepared ubuntu20.04-epic container and followed up to add libtiff-dev package in it::
     
-* hpc-build steps (aws case)::
+* hpc-stack build steps (based on a ubuntu linux container on aws case)::
 
     singularity pull ubuntu20.04-epic.sif docker://noaaepic/ubuntu20.04-epic
 
