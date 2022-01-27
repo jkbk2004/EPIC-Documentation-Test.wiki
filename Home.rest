@@ -30,11 +30,11 @@ Build and test runs are classified into two approaches based on container and no
      
 
 Containers
-==========
+----------
 
-Both the build_intel and build_ubuntu use the stack_custom.yaml to build the HPC-stack, while the build_macOS uses the stack_mac.yaml configuration. The packages that are installed for both of these yaml files can be found here: `hpc-stack_yaml_pkgs <https://docs.google.com/spreadsheets/d/122bCY4Mh9LlR8ePTHOYfMI7xZWUtZaDbPH2krA-9Fn0/edit?usp=sharing>`__
+* Several containers currently available on AUS team::
 
-The HPC-stack uses the Intel ‘classic’ compilers (ifort, icc, icpc), which are equivalent to the new set of paid compilers. These Intel ‘classic’ compilers are still free and are a part of the Intel OneAPI name.
+    docker://noaaepic/ubuntu20.04-epic
 
 Items and actions taken on 01-26-2022
 -------------------------------------
