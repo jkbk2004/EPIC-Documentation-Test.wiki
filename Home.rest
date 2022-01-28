@@ -16,7 +16,7 @@ Build and test runs are classified into two approaches based on container and no
    :widths: 10, 15, 15, 15, 15, 15, 15, 15, 15
 
    "hpc-stack", "intel", "", "gnu-9.3", "", "", "", "", ""
-   "SRW", "intel", "", "gnu-9.3", "", "", "", "", ""
+   "SRW", "intel", "intel", "gnu-9.3", "", "", "", "", ""
 
 
 .. csv-table:: Container
