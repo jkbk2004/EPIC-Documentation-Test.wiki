@@ -57,10 +57,10 @@ Current documents and instructions
 Action items
 ------------
 
-* Daily updates::
+* Daily updates:
      01-26-2022: prepared ubuntu20.04-epic container and followed up to add libtiff-dev package in it
 
-     01-27-2022: completed SRW container and non-container build test on Cheyenne, progress on hpc-stack build within ubuntu20.04 container, w3emc CMAKEHandle missing issue in v2.9.2 (downgraded to v2.9.1)
+     01-27-2022: completed SRW container and non-container build test on Cheyenne, progress on hpc-stack build within ubuntu20.04 container
     
 * hpc-stack build steps - option I (based on a ubuntu linux container on aws case)::
 
