@@ -98,6 +98,11 @@ Action items
 
     ./build_stack.sh -p /contrib/Jong.Kim/hpc-stack/hpc-modules -c config/config_custom.sh -y stack/stack_custom.yaml 
 
+    module use /contrib/Jong.Kim/hpc-stack/hpc-modules/modulefiles/stack
+
+    module load hpc hpc-gnu hpc-openmpi
+
+    module list
 
 * UFS-SRW model build and forecast setup on HPCs: non-container approach::
     
