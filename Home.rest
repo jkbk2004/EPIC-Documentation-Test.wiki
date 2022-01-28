@@ -82,7 +82,7 @@ Action items
 
     ./setup_modules.sh -p /contrib/Jong.Kim/hpc-stack/hpc-modules -c config/config_custom.sh
 
-    Keayboard inputs: YES/YES/YES
+    Keyboard inputs: YES/YES/YES
 
     sed -i "10 a source /usr/share/lmod/6.6/init/bash" ./build_stack.sh
 
