@@ -59,6 +59,7 @@ Action items
 
 * Daily updates::
      01-26-2022: prepared ubuntu20.04-epic container and followed up to add libtiff-dev package in it
+
      01-27-2022: completed SRW container and non-container build test on Cheyenne 
     
 * hpc-stack build steps (based on a ubuntu linux container on aws case)::
