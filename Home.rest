@@ -92,7 +92,10 @@ Action items
 
     sed -i '10 a export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:$LD_LIBRARY_PATH' ./build_stack.sh
 
-    ./build_stack.sh -p /home/jong/hpc-stack/cloud/hpc-modules -c config/config_custom.sh -y stack/stack_custom.yaml -m
+    There is w3emc/nemsio dependency issue in the branch: suggest to build w3emc before nemsio. Take a look at /contrib/Jong.Kim/hpc-stack/hpc-stack/build_stack.sh
+
+    ./build_stack.sh -p /home/jong/hpc-stack/cloud/hpc-modules -c config/config_custom.sh -y stack/stack_custom.yaml -m 
+
 
 * UFS-SRW model build and forecast setup on HPCs: non-container approach::
     
