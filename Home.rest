@@ -60,7 +60,7 @@ Action items
 * Daily updates::
      01-26-2022: prepared ubuntu20.04-epic container and followed up to add libtiff-dev package in it
 
-     01-27-2022: completed SRW container and non-container build test on Cheyenne, progress on hpc-stack build within ubuntu20.04 container
+     01-27-2022: completed SRW container and non-container build test on Cheyenne, progress on hpc-stack build within ubuntu20.04 container, w3emc CMAKEHandle missing issue in v2.9.2 (downgraded to v2.9.1)
     
 * hpc-stack build steps (based on a ubuntu linux container on aws case)::
 
@@ -68,17 +68,17 @@ Action items
 
     singularity build --sandbox ubuntu20.04-epic ubuntu20.04-epic.sif
 
-    cd ubuntu20.04-epic and make contrib dir to mount /contrib to the container
+    cd to ubuntu20.04-epic and make contrib dir to mount /contrib to the container
 
     cd ..
 
     git clone -b feature/singularity https://github.com/noaa-emc/hpc-stack.git
 
-    cd ubuntu20.04-epic
+    cd to ubuntu20.04-epic
 
     singularity shell -e --writable --bind /contrib:/contrib ubuntu20.04-epic
 
-    cd hpc-stack
+    cd to hpc-stack
 
     ./setup_modules.sh -p /contrib/Jong.Kim/hpc-stack/hpc-modules -c config/config_custom.sh
 
