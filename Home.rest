@@ -102,7 +102,7 @@ Action items
 
     module load hpc hpc-gnu hpc-openmpi
 
-    module list
+    module avail
 
 * UFS-SRW model build and forecast setup on HPCs: non-container approach::
     
