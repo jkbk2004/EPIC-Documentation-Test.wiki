@@ -62,7 +62,7 @@ Action items
 
      01-27-2022: completed SRW container and non-container build test on Cheyenne, progress on hpc-stack build within ubuntu20.04 container
     
-* hpc-stack build steps - option I (based on a ubuntu linux container on aws case)::
+* hpc-stack build steps - option I (based on a ubuntu linux container)::
 
     singularity pull ubuntu20.04-epic.sif docker://noaaepic/ubuntu20.04-epic
 
@@ -92,7 +92,7 @@ Action items
     
 
 
-* hpc-stack build steps - option II (based on a ubuntu linux container on aws case)::
+* hpc-stack build steps - option II (based on a ubuntu linux container)::
 
     singularity pull ubuntu20.04-epic.sif docker://noaaepic/ubuntu20.04-epic
 
