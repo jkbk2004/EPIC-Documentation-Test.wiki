@@ -34,7 +34,7 @@ Containers
 
 * Several containers currently available on AUS team (built on ubuntu20.04 container)::
 
-    docker://noaaepic/ubuntu20.04-epic
+    docker://noaaepic/ubuntu20.04-gnu9.3
 
     docker://noaaepic/ubuntu20.04-hpc-stack
 
