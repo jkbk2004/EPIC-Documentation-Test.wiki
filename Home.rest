@@ -96,6 +96,32 @@ Action items
 
     module avail
     
+* UFS-SRW model build and forecast setup on HPCs: container approach::
+    
+    Clone the develop branch of the UFS-SRW weather application repository:
+
+    git clone https://github.com/ufs-community/ufs-srweather-app
+
+    cd ufs-srweather-app
+
+    Check out submodules:
+
+    ./manage_externals/checkout_externals
+
+    sed -i 's/wgrib2_lib/wgrib2/g' ./src/UFS_UTILS/sorc/chgres_cube.fd/CMakeLists.txt
+
+    sed -i '/wgrib2_api/d' ./src/UFS_UTILS/sorc/chgres_cube.fd/CMakeLists.txt
+
+    Set build environments and modules:
+
+    ln -s /usr/bin/python3 /usr/bin/python
+
+    module load hpc hpc-gnu hpc-openmpi hpc-python
+module load netcdf hdf5 bacio sfcio sigio nemsio w3emc esmf fms crtm g2 png zlib g2tmpl ip sp w3nco cmakemodules gfsio wgrib2 upp
+
+    
+
+
 
 * UFS-SRW model build and forecast setup on HPCs: non-container approach::
     
