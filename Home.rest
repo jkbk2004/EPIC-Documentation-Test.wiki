@@ -74,7 +74,7 @@ Action items
 
     git clone -b feature/ubuntu20.04 https://github.com/jkbk2004/hpc-stack
 
-    singularity shell -e --writable --bind /contrib:/contrib ubuntu20.04-epic
+    singularity shell -e --writable --bind /contrib:/contrib ubuntu20.04-gnu9.3
 
     cd to hpc-stack
 
