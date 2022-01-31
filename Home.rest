@@ -100,19 +100,18 @@ Action items
 
 * hpc-stack build steps - option II (based on a ubuntu linux container)::
 
-    singularity pull ubuntu20.04-epic.sif docker://noaaepic/ubuntu20.04-epic
+    singularity pull ubuntu20.04-gnu9.3.sif docker://noaaepic/ubuntu20.04-gnu9.3
 
-    singularity build --sandbox ubuntu20.04-epic ubuntu20.04-epic.sif
+    singularity build --sandbox ubuntu20.04-gnu9.3 ubuntu20.04-gnu9.3.sif
 
-    cd to ubuntu20.04-epic and make contrib dir to mount /contrib to the container
+    cd to ubuntu20.04-gnu9.3 and mkdir contrib to mount /contrib to the container
 
     cd ..
 
     git clone -b feature/singularity https://github.com/noaa-emc/hpc-stack.git
 
-    cd to ubuntu20.04-epic
 
-    singularity shell -e --writable --bind /contrib:/contrib ubuntu20.04-epic
+    singularity shell -e --writable --bind /contrib:/contrib ubuntu20.04-gnu9.3
 
     cd to hpc-stack
 
