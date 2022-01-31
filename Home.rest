@@ -96,7 +96,15 @@ Action items
 
     module avail
     
-* UFS-SRW model build and forecast setup on HPCs: container approach::
+* UFS-SRW model build and forecast setup on HPCs (container approach on ubuntu laptop)::
+   
+    singularity pull ubuntu20.04-hpc-stack.sif docker://noaaepic/ubuntu20.04-hpc-stack:0.1
+
+    singularity build --sandbox ubuntu20.04-hpc-stack-0.1 ubuntu20.04-hpc-stack-0.1.sif
+
+    mkdir home inside sandbox
+
+    singularity shell -e --writable --bind /home:/home ubuntu20.04-hpc-stack
     
     Clone the develop branch of the UFS-SRW weather application repository:
 
