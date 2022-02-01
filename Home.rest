@@ -110,7 +110,7 @@ Action items
     
     Clone the develop branch of the UFS-SRW weather application repository:
 
-    git clone -b feature/srw-docker https://github.com/jkbk2004/ufs-srweather-app
+    git clone https://github.com/jkbk2004/ufs-srweather-app
 
     cd ufs-srweather-app
 
