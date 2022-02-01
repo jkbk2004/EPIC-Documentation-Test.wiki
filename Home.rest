@@ -110,7 +110,7 @@ Action items
     
     Clone the develop branch of the UFS-SRW weather application repository:
 
-    git clone https://github.com/ufs-community/ufs-srweather-app
+    git clone -b feature/srw-docker https://github.com/jkbk2004/ufs-srweather-app
 
     cd ufs-srweather-app
 
@@ -125,6 +125,8 @@ Action items
     Set build environments and modules:
 
     ln -s /usr/bin/python3 /usr/bin/python
+
+    source /usr/share/lmod/6.6/init/profile
 
     module load hpc hpc-gnu hpc-openmpi hpc-python
 
