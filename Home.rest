@@ -118,10 +118,6 @@ Action items
 
     ./manage_externals/checkout_externals
 
-    sed -i 's/wgrib2_lib/wgrib2/g' ./src/UFS_UTILS/sorc/chgres_cube.fd/CMakeLists.txt
-
-    sed -i '/wgrib2_api/d' ./src/UFS_UTILS/sorc/chgres_cube.fd/CMakeLists.txt
-
     Set build environments and modules:
 
     ln -s /usr/bin/python3 /usr/bin/python
