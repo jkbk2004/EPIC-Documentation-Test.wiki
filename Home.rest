@@ -98,7 +98,7 @@ Action items
     
 * UFS-SRW model build and forecast setup on HPCs (container approach on ubuntu laptop)::
    
-    singularity pull ubuntu20.04-hpc-stack.sif docker://noaaepic/ubuntu20.04-hpc-stack:0.1
+    singularity pull ubuntu20.04-hpc-stack-0.1.sif docker://noaaepic/ubuntu20.04-hpc-stack:0.1
 
     singularity build --sandbox ubuntu20.04-hpc-stack-0.1 ubuntu20.04-hpc-stack-0.1.sif
 
