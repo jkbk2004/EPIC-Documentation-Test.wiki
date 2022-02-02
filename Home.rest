@@ -92,7 +92,7 @@ Action items
 
     sed -i "10 a export LD_LIBRARY_PATH=/usr/local/lib64:/usr/local/lib:$LD_LIBRARY_PATH" ./build_stack.sh
 
-    ./build_stack.sh -p /contrib/Jong.Kim/hpc-stack/hpc-modules -c config/config_custom.sh -y stack/stack_custom.yaml -m
+    ./build_stack.sh -p /contrib/Jong.Kim/hpc-stack/hpc-modules -c config/config_custom.sh -y stack/stack_noaa.yaml -m
 
     make sure cmake3.21 (or higher version) available to install mapl
 
