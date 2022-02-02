@@ -94,11 +94,18 @@ Action items
 
     ./build_stack.sh -p /contrib/Jong.Kim/hpc-stack/hpc-modules -c config/config_custom.sh -y stack/stack_custom.yaml -m
 
+    make sure cmake3.21 (or higher version) available
+
     module use /contrib/Jong.Kim/hpc-stack/hpc-modules/modulefiles/stack
 
     module load hpc hpc-gnu hpc-openmpi
 
     module avail
+
+    module load netcdf hdf5 bacio sfcio sigio nemsio w3emc esmf fms crtm g2 png zlib g2tmpl ip sp w3nco cmake gfsio wgrib2 upp
+
+    ./build_stack.sh -p /contrib/Jong.Kim/hpc-stack/hpc-modules -c config/config_custom.sh -y stack/stack_mapl.yaml -m
+
     
 * UFS-SRW model build and forecast setup on HPCs (container approach on ubuntu laptop)::
    
