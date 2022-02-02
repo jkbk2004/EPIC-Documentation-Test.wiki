@@ -64,6 +64,8 @@ Action items
     
      01-31-2022: fms/2020.04.03, cmake/3.20 (mapl needs cmake/3.21), fortran dialect issue in fv3 diag files
 
+     02-01-2022: ip2 needs cmake3.20 but mapl needs cmake3.21
+
 * hpc-stack build steps - option I (based on a ubuntu linux container, this is an example for the use in cloud with userid Jong.Kim)::
 
     singularity pull ubuntu20.04-gnu9.3.sif docker://noaaepic/ubuntu20.04-gnu9.3
