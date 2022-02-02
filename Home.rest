@@ -16,14 +16,14 @@ Build and test runs are classified into two approaches based on container and no
    :widths: 10, 15, 15, 15, 15, 15, 15, 15, 15
 
    "hpc-stack", "intel, gnu-9.3", "intel, gnu-9.3", "gnu-9.3", "gnu-9.3", "", "gnu-9.3", "", ""
-   "SRW", "intel", "intel", "gnu-9.3", "", "", "", "", ""
+   "SRW", "intel", "intel", "gnu-9.3", "", "gnu-9.3", "", "", ""
 
 
 .. csv-table:: Container
    :header: "Apps", "Orion","Cheyenne","AWS","GC","Azure","Ubuntu","MacOS","Redline cluster" 
    :widths: 10, 15, 15, 15, 15, 15, 15, 15, 15
 
-   "SRW", "gnu-9.3", "gnu-9.3", "gnu-9.3", "gnu-9.3", "", "", "", ""
+   "SRW", "gnu-9.3", "gnu-9.3", "gnu-9.3", "gnu-9.3", "", "gnu-9.3", "", ""
 
 
 
