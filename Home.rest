@@ -66,7 +66,7 @@ Action items
 
      02-01-2022: ip2 needs cmake3.20 but mapl needs cmake3.21
 
-     02-04-2022: hpc-stack builds ok on orion/cheyenne with intel-2021-2, needs to follow up hpc-stack issue#378, needs to follow up with Jeff's request for s2s fully coupled ufs build option
+     02-04-2022: hpc-stack builds ok on orion/cheyenne with intel-2021-2, needs to follow up hpc-stack issue#378, needs to follow up with Jeff's request for s2s fully coupled ufs build option,cheyenne role accounts
 
 * hpc-stack build steps - option I (based on a ubuntu linux container, this is an example for the use in cloud with userid Jong.Kim)::
 
