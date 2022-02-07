@@ -234,3 +234,38 @@ sphinx usage:
 .. _link2: https://github.com/jkbk2004/ufs-srweather-app/blob/develop/docs/UsersGuide/README
 
 
+git clone -b gspedits https://github.com/jkbk2004/ufs-srweather-app gspedits
+
+git clone https://github.com/ufs-community/ufs-srweather-app
+
+cd ufs-srweather-app
+
+git remote -v
+
+git remote rename origin upstream
+
+git remote -v
+
+git remote add origin https://github.com/gillian-gitid/ufs-srweather-app
+
+git remote -v
+
+git remote update
+
+git remote -v
+
+git checkout -b gspedits
+
+git checkout gspedits
+
+git branch
+
+git add -A
+
+git commit -m"add nice and short comments"
+
+git push origin gspedits
+
+
+
+
